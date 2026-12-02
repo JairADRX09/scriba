@@ -1,0 +1,30 @@
+{
+  "world": "Veren",
+  "resources": [
+    { "id": "aldren", "kind": "character", "name": "Aldren" },
+    { "id": "elira", "kind": "character", "name": "Elira" },
+    { "id": "arven", "kind": "place", "name": "Arven" }
+  ],
+  "fragments": [
+    {
+      "checkpoint": "CP-002",
+      "text": "Aldren murió al amanecer. Elira sostuvo su mano hasta el último aliento.",
+      "expectedVitalStatus": "dead"
+    },
+    {
+      "checkpoint": "CP-004",
+      "text": "Aldren, vivo, entró en el consejo de Arven y ordenó abrir las puertas.",
+      "expectedVitalStatus": "alive"
+    },
+    {
+      "checkpoint": "CP-001",
+      "text": "El rey Aldren cayó al bajar del carruaje.",
+      "expectedVitalStatus": null
+    },
+    {
+      "checkpoint": "CP-003",
+      "text": "El médico aseguró ante el consejo que Aldren había muerto.",
+      "expectedVitalStatus": null
+    }
+  ]
+}

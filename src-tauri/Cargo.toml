@@ -1,0 +1,29 @@
+[package]
+name = "scriba"
+version = "0.1.1"
+description = "Escritorio de escritura narrativa"
+authors = ["Scriba"]
+edition = "2021"
+rust-version = "1.89"
+
+[lib]
+name = "scriba_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2.5.6", features = [] }
+
+[dependencies]
+image = { version = "=0.25.9", default-features = false, features = ["jpeg", "png"] }
+reqwest = { version = "=0.12.28", default-features = false, features = ["json"] }
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1"
+rusqlite = { version = "0.38.0", features = ["bundled", "backup"] }
+sha2 = "=0.10.9"
+tauri = { version = "2.10.3", features = [] }
+tauri-plugin-dialog = "2.7.0"
+tokio = { version = "1", features = ["macros", "sync"] }
+uuid = { version = "1.22.0", features = ["v4", "serde"] }
+
+[dev-dependencies]
+tempfile = "3"
